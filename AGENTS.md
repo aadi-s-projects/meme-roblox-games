@@ -5,11 +5,12 @@ Every AI assistant (Claude, Codex, Cursor, Gemini, etc.) working in this repo fo
 ## Before you change anything
 - Read `docs/design-playbook.md` and the game's own `games/<slug>/DESIGN.md`.
 - Read the game's implementation Issue (label `implementation`, title `[<slug>] Implementation`). If there isn't one, create it.
-- Only build games that are approved in `ideas/approved.md`.
+- Only build games that are approved in `ideas/approved.md`. Only Aadi (the repo owner, GitHub `author_association` = OWNER) can approve ideas.
 
 ## Working on code
 - One branch per change: `game/<slug>` for a new game, `<your-name>/<slug>-<topic>` for later changes.
 - Open a pull request into `main`. Never push directly to `main`. Aadi merges.
+  - Only exception: the daily ideas run may commit files under `ideas/` straight to `main`.
 - Code is Luau, synced with Rojo. Server code goes in `src/server`, client in `src/client`, shared modules in `src/shared`.
 - Use `--!strict` at the top of new modules where practical.
 - Put all prices, game pass IDs and developer product IDs in `src/shared/Config.luau`, never scattered through code.
