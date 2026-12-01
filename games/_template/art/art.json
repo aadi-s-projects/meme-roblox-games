@@ -1,0 +1,42 @@
+{
+  "images": [
+    {
+      "file": "icon.png",
+      "size": [512, 512],
+      "background": { "gradient": ["#58c4ff", "#7a5cff"] },
+      "shapes": [
+        { "type": "star", "center": [90, 90], "radius": 45, "fill": "#ffffff" },
+        { "type": "star", "center": [440, 130], "radius": 30, "fill": "#ffe066" },
+        { "type": "circle", "center": [256, 250], "radius": 150, "fill": "#ffd23f", "outline": "#1e1e2e", "width": 12 },
+        { "type": "ellipse", "box": [190, 190, 230, 250], "fill": "#1e1e2e" },
+        { "type": "ellipse", "box": [282, 190, 322, 250], "fill": "#1e1e2e" },
+        { "type": "line", "points": [[185, 300], [256, 345], [327, 300]], "fill": "#1e1e2e", "width": 14 },
+        { "type": "text", "text": "TEMPLATE", "center": [256, 455], "size": 64, "fill": "#ffffff", "stroke": "#1e1e2e", "stroke_width": 8 }
+      ]
+    },
+    {
+      "file": "thumbnail.png",
+      "size": [1920, 1080],
+      "background": { "gradient": ["#58c4ff", "#7a5cff"] },
+      "shapes": [
+        { "type": "rect", "box": [0, 820, 1920, 1080], "fill": "#6abe30" },
+        { "type": "circle", "center": [1400, 520], "radius": 300, "fill": "#ffd23f", "outline": "#1e1e2e", "width": 18 },
+        { "type": "ellipse", "box": [1290, 400, 1350, 490], "fill": "#1e1e2e" },
+        { "type": "ellipse", "box": [1450, 400, 1510, 490], "fill": "#1e1e2e" },
+        { "type": "line", "points": [[1280, 610], [1400, 690], [1520, 610]], "fill": "#1e1e2e", "width": 22 },
+        { "type": "text", "text": "TEMPLATE\nGAME", "center": [560, 420], "size": 180, "fill": "#ffffff", "stroke": "#1e1e2e", "stroke_width": 14 },
+        { "type": "rect", "box": [300, 660, 820, 780], "radius": 40, "fill": "#ff4f79", "outline": "#1e1e2e", "width": 10 },
+        { "type": "text", "text": "NEW!", "center": [560, 720], "size": 80, "fill": "#ffffff" }
+      ]
+    },
+    {
+      "file": "ui/coin.png",
+      "size": [256, 256],
+      "transparent_background": true,
+      "shapes": [
+        { "type": "circle", "center": [128, 128], "radius": 110, "fill": "#ffc83d", "outline": "#b8860b", "width": 14 },
+        { "type": "star", "center": [128, 128], "radius": 60, "fill": "#fff3b0" }
+      ]
+    }
+  ]
+}

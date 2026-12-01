@@ -1,6 +1,6 @@
 --!strict
 -- Minimal placeholder UI so the template is playable: click, rebirth, daily reward, codes, shop.
--- Each game replaces this with its own UI (built in Studio and saved under assets/).
+-- Each game replaces this with its own UI, built in code using images from Assets.luau.
 
 local MarketplaceService = game:GetService("MarketplaceService")
 local Players = game:GetService("Players")

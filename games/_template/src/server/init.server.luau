@@ -7,7 +7,9 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Config = require(ReplicatedStorage.Shared.Config)
 local PlayerData = require(script.PlayerData)
 local Monetization = require(script.Monetization)
+local MapBuilder = require(script.MapBuilder)
 
+MapBuilder.build()
 PlayerData.start()
 Monetization.start()
 

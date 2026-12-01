@@ -50,5 +50,6 @@ What these games borrow from successful Roblox games, and the rules for making m
 - [ ] Data saves (DataStore) and survives rejoining
 - [ ] Shop with at least 2 passes and 2 products, IDs in `Config.luau`
 - [ ] Daily reward + 3 launch codes
+- [ ] Placeholder map (MapBuilder) and 2D art (make_art.py), then Studio art pass
 - [ ] Thumbnail, icon and description (no copyrighted art)
 - [ ] Tested on phone and tablet layouts (most kid players are on mobile)
