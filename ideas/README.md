@@ -1,6 +1,6 @@
 # Ideas
 
-Each daily run saves its ideas here as `YYYY-MM-DD.md` and posts the same ideas as a Discussion in **Daily Ideas**.
+Each daily run saves its ideas here as `YYYY-MM-DD.md` and posts the same ideas as an Issue labeled `daily-ideas`.
 
 ## Idea format
 For each idea:
@@ -13,6 +13,6 @@ For each idea:
 - **Build size:** S (1–2 days), M (3–5 days), L (1–2 weeks)
 
 ## Approving
-Reply to the Discussion with `approve <number>`, e.g. `approve 2`. You can approve more than one, or reply `none`. You can add notes, e.g. `approve 1 — make it an obby, not a simulator`.
+Comment on the Issue with `approve <number>`, e.g. `approve 2`. You can approve more than one, or reply `none`. You can add notes, e.g. `approve 1 — make it an obby, not a simulator`.
 
 Approved ideas are logged in `approved.md`.

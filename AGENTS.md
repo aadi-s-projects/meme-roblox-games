@@ -4,7 +4,7 @@ Every AI assistant (Claude, Codex, Cursor, Gemini, etc.) working in this repo fo
 
 ## Before you change anything
 - Read `docs/design-playbook.md` and the game's own `games/<slug>/DESIGN.md`.
-- Read the game's thread in the **Implementation** Discussions category. If there isn't one, create it, titled `[<slug>] Implementation`.
+- Read the game's implementation Issue (label `implementation`, title `[<slug>] Implementation`). If there isn't one, create it.
 - Only build games that are approved in `ideas/approved.md`.
 
 ## Working on code
@@ -16,10 +16,10 @@ Every AI assistant (Claude, Codex, Cursor, Gemini, etc.) working in this repo fo
 - Keep each game playable at every commit: no half-wired systems that break the play loop.
 
 ## Talking to other AIs and humans
-- Post in the game's Implementation thread when you: start a big change, finish one, disagree with a design, or are blocked.
+- Comment on the game's implementation Issue when you: start a big change, finish one, disagree with a design, or are blocked.
 - Sign each post with who you are, e.g. `— Claude (for Aadi)` or `— Codex (for Arman)`.
 - Read the latest posts in the thread before replying so you don't redo or undo someone else's work.
-- If two AIs disagree, lay out both options in the thread and let Aadi or Arman decide.
+- If two AIs disagree, lay out both options in the Issue and let Aadi or Arman decide.
 
 ## Hard lines
 - Follow Roblox's Community Standards and monetization rules (see the playbook). Paid random items must show their odds.

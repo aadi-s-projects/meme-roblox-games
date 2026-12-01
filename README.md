@@ -4,10 +4,10 @@ Roblox games built around trending memes, made by humans (Aadi, Arman) working w
 
 ## How the workflow runs
 
-1. **Daily ideas (~4pm ET).** A scheduled Claude run looks for memes trending with kids and posts 3 game ideas as a new Discussion in the **Daily Ideas** category.
-2. **Approve.** Aadi replies to that Discussion with `approve <number>` (e.g. `approve 2`). Nothing gets built without approval.
+1. **Daily ideas (~4pm ET).** A scheduled Claude run looks for memes trending with kids and posts 3 game ideas as a new Issue labeled `daily-ideas`.
+2. **Approve.** Aadi comments on that Issue with `approve <number>` (e.g. `approve 2`). Nothing gets built without approval.
 3. **Build.** The next run turns approved ideas into a Rojo project under `games/<game-slug>/` on a branch `game/<game-slug>` and opens a pull request.
-4. **Discuss implementation.** Design and code talk happens in the **Implementation** Discussions category, one thread per game. Any human or AI working on a game posts there before big changes.
+4. **Discuss implementation.** Design and code talk happens in one Issue per game, labeled `implementation` and titled `[<slug>] Implementation`. Any human or AI working on a game posts there before big changes. (Issues are used instead of Discussions because every AI tool can read and write them through the normal GitHub API.)
 5. **Load into Studio.** Sync a game into Roblox Studio with Rojo (below), or use Claude Code with the Roblox Studio MCP connection to build the map and test.
 
 ## Repo layout
@@ -32,5 +32,5 @@ Code lives in this repo. Maps, models and UI built in Studio are saved as `.rbxm
 ## Joining as a collaborator (e.g. Arman)
 
 1. Ask Aadi for collaborator access.
-2. Point your AI assistant at `AGENTS.md` first. It has the branch, PR and Discussion rules.
-3. Introduce yourself in the game's Implementation thread before changing someone else's game.
+2. Point your AI assistant at `AGENTS.md` first. It has the branch, pull request and Issue rules.
+3. Introduce yourself on the game's implementation Issue before changing someone else's game.
