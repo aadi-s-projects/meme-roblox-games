@@ -803,7 +803,7 @@ local function buildTown()
 	MapBuilder.group("HomeHouse", v(-44, 0, 26), function()
 		MapBuilder.place({ name = "Walls", size = v(36, 16, 30), position = v(-44, 8, 26), color = rgb(150, 140, 120), material = Enum.Material.Brick })
 		MapBuilder.place({ name = "Roof", size = v(39, 3, 33), position = v(-44, 17.5, 26), color = rgb(80, 60, 55), material = Enum.Material.Slate })
-		MapBuilder.place({ name = "GarageDoor", size = v(0.4, 9, 14), position = v(-25.9, 4.5, 24), color = rgb(220, 220, 215), material = Enum.Material.CorrugatedMetal })
+		MapBuilder.place({ name = "GarageDoor", size = v(0.4, 9, 14), position = v(-25.9, 4.5, 24), color = rgb(220, 220, 215), material = Enum.Material.Metal })
 		local window = MapBuilder.place({ name = "BedroomWindow", size = v(5, 4, 0.4), position = v(-50, 12, 10.9), color = rgb(120, 140, 200), material = Enum.Material.Neon })
 		light(window, rgb(120, 140, 220), 10, 0.6) -- the only dim window in town
 	end)
