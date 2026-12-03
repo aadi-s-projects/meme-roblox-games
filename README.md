@@ -16,6 +16,7 @@ Roblox games built around trending memes, made by humans (Aadi, Arman) working w
 ```
 docs/                  design playbook, collaboration rules, Studio art pass
 tools/make_art.py      draws a game's icon, thumbnail and UI images from art/art.json
+tools/build_place.py   builds games/<slug>/build/<slug>.rbxlx to open in Studio without Rojo
 ideas/                 archive of daily ideas + approval log
 games/_template/       starter Rojo project every game copies
 games/<game-slug>/     one folder per game
