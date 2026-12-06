@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "file": "icon.png",
+      "size": [512, 512],
+      "background": { "gradient": ["#ff8a3d", "#6b2d5c"] },
+      "shapes": [
+        { "type": "circle", "center": [420, 95], "radius": 55, "fill": "#ffd98a" },
+        { "type": "rect", "box": [0, 380, 512, 512], "fill": "#3b3b42" },
+        { "type": "rect", "box": [0, 438, 512, 450], "fill": "#f5c22a" },
+        { "type": "rect", "box": [70, 200, 440, 360], "radius": 22, "fill": "#f5be28", "outline": "#1d1d22", "width": 10 },
+        { "type": "rect", "box": [70, 280, 440, 300], "fill": "#1d1d22" },
+        { "type": "rect", "box": [95, 220, 160, 268], "radius": 6, "fill": "#7a8a99", "outline": "#1d1d22", "width": 6 },
+        { "type": "rect", "box": [175, 220, 240, 268], "radius": 6, "fill": "#8e5a32", "outline": "#1d1d22", "width": 6 },
+        { "type": "rect", "box": [255, 220, 320, 268], "radius": 6, "fill": "#7a8a99", "outline": "#1d1d22", "width": 6 },
+        { "type": "rect", "box": [335, 220, 420, 268], "radius": 6, "fill": "#9aa3ad", "outline": "#1d1d22", "width": 6 },
+        { "type": "polygon", "points": [[440, 230], [470, 245], [440, 260]], "fill": "#d0d4da", "outline": "#1d1d22", "width": 4 },
+        { "type": "polygon", "points": [[440, 290], [470, 305], [440, 320]], "fill": "#d0d4da", "outline": "#1d1d22", "width": 4 },
+        { "type": "rect", "box": [230, 168, 290, 200], "radius": 6, "fill": "#59603f", "outline": "#1d1d22", "width": 6 },
+        { "type": "rect", "box": [282, 176, 340, 188], "fill": "#1d1d22" },
+        { "type": "circle", "center": [140, 365], "radius": 32, "fill": "#1d1d22" },
+        { "type": "circle", "center": [370, 365], "radius": 32, "fill": "#1d1d22" },
+        { "type": "rect", "box": [8, 290, 48, 380], "radius": 6, "fill": "#78aa5a", "outline": "#1d1d22", "width": 5 },
+        { "type": "rect", "box": [12, 262, 44, 294], "radius": 6, "fill": "#8cc46a", "outline": "#1d1d22", "width": 5 },
+        { "type": "circle", "center": [22, 276], "radius": 5, "fill": "#fff07a" },
+        { "type": "circle", "center": [36, 276], "radius": 5, "fill": "#fff07a" },
+        { "type": "rect", "box": [44, 300, 74, 312], "fill": "#8cc46a", "outline": "#1d1d22", "width": 3 },
+        { "type": "text", "text": "ZOMBIE BUS", "center": [256, 66], "size": 60, "fill": "#ffffff", "stroke": "#1d1d22", "stroke_width": 9 },
+        { "type": "text", "text": "TRAIL", "center": [256, 140], "size": 64, "fill": "#f5c22a", "stroke": "#1d1d22", "stroke_width": 9 }
+      ]
+    },
+    {
+      "file": "thumbnail.png",
+      "size": [1920, 1080],
+      "background": { "gradient": ["#ff8a3d", "#5a2550"] },
+      "shapes": [
+        { "type": "circle", "center": [1650, 230], "radius": 140, "fill": "#ffd98a" },
+        { "type": "rect", "box": [0, 780, 1920, 1080], "fill": "#3b3b42" },
+        { "type": "rect", "box": [0, 900, 1920, 918], "fill": "#f5c22a" },
+        { "type": "rect", "box": [620, 430, 1500, 760], "radius": 40, "fill": "#f5be28", "outline": "#1d1d22", "width": 16 },
+        { "type": "rect", "box": [620, 600, 1500, 630], "fill": "#1d1d22" },
+        { "type": "rect", "box": [660, 460, 820, 570], "radius": 10, "fill": "#7a8a99", "outline": "#1d1d22", "width": 10 },
+        { "type": "rect", "box": [850, 460, 1010, 570], "radius": 10, "fill": "#8e5a32", "outline": "#1d1d22", "width": 10 },
+        { "type": "rect", "box": [1040, 460, 1200, 570], "radius": 10, "fill": "#7a8a99", "outline": "#1d1d22", "width": 10 },
+        { "type": "rect", "box": [1230, 460, 1460, 570], "radius": 10, "fill": "#9aa3ad", "outline": "#1d1d22", "width": 10 },
+        { "type": "rect", "box": [1000, 370, 1120, 430], "radius": 10, "fill": "#59603f", "outline": "#1d1d22", "width": 10 },
+        { "type": "rect", "box": [1110, 385, 1230, 410], "fill": "#1d1d22" },
+        { "type": "circle", "center": [790, 770], "radius": 70, "fill": "#1d1d22" },
+        { "type": "circle", "center": [1330, 770], "radius": 70, "fill": "#1d1d22" },
+        { "type": "rect", "box": [300, 600, 380, 790], "radius": 12, "fill": "#78aa5a", "outline": "#1d1d22", "width": 8 },
+        { "type": "rect", "box": [305, 540, 375, 605], "radius": 12, "fill": "#8cc46a", "outline": "#1d1d22", "width": 8 },
+        { "type": "circle", "center": [325, 568], "radius": 9, "fill": "#fff07a" },
+        { "type": "circle", "center": [355, 568], "radius": 9, "fill": "#fff07a" },
+        { "type": "rect", "box": [375, 620, 450, 640], "fill": "#8cc46a", "outline": "#1d1d22", "width": 5 },
+        { "type": "rect", "box": [130, 640, 200, 790], "radius": 12, "fill": "#6f9c52", "outline": "#1d1d22", "width": 8 },
+        { "type": "rect", "box": [133, 590, 197, 645], "radius": 12, "fill": "#82b862", "outline": "#1d1d22", "width": 8 },
+        { "type": "circle", "center": [152, 614], "radius": 8, "fill": "#fff07a" },
+        { "type": "circle", "center": [178, 614], "radius": 8, "fill": "#fff07a" },
+        { "type": "text", "text": "ZOMBIE BUS TRAIL", "center": [960, 140], "size": 150, "fill": "#ffffff", "stroke": "#1d1d22", "stroke_width": 14 },
+        { "type": "text", "text": "BUILD YOUR BUS.  SURVIVE THE ROAD.", "center": [960, 280], "size": 70, "fill": "#f5c22a", "stroke": "#1d1d22", "stroke_width": 9 }
+      ]
+    }
+  ]
+}
